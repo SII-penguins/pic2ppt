@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pic2PPT 可编辑还原"
+  short_description: "一句话自动建 Goal，逐页还原为可编辑 PowerPoint"
+  default_prompt: "使用 $pic2ppt，把这些图片还原为可编辑 PPT"
